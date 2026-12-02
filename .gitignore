@@ -1,0 +1,9 @@
+# Datos locales de persistencia de Keycloak (H2)
+keycloak_data/
+
+# Entornos virtuales y caché de Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
